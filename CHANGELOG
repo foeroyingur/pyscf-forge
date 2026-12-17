@@ -5,6 +5,14 @@ PySCF-Forge (unreleased)
     decorators for SCF, analytical pressures for SCF and post-HF methods, XPCav nuclear gradients
   - Localized active space methods: LASCI, LASSCF, LAS-PDFT; LASSCF nuclear gradients (of the
     state-averaged energy, for state-averaged LASSCF)
+  - Polarizable and electrostatic embedding through an interface to PyFraME
+    (0.7.0 or newer), `pyscf.pyframe_embedding`, for SCF, DFT, post-SCF, CASCI/CASSCF and TDSCF, with
+    analytic SCF nuclear gradients and Hessians, CASSCF nuclear gradients,
+    nuclear gradients of post-SCF, CASCI and TDSCF methods in an
+    electrostatic or frozen potential, and of TDA/TDHF/TDDFT excitations
+    over a polarizable ground state. The potential is a PyFraME
+    JSON or HDF5 file or a PyFraME snapshot built in memory. PyFraME is installed
+    with the `pyframe` extra: `pip install pyscf-forge[pyframe]`.
 
 
 PySCF-Forge 1.1.1 (2026-03-15)
